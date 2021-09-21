@@ -2,7 +2,7 @@
 
 **Input**
 
-_Acceleration_:
+_Acceleration:_
 Keyboard: Use the W key to accelerate 
 Controller: Use the Right Trigger to accelerate
 
