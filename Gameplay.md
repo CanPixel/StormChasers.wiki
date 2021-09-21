@@ -2,11 +2,13 @@
 
 **Input**
 
+
 _Acceleration:_
 
 Keyboard: Use the W key to accelerate 
 
 Controller: Use the Right Trigger to accelerate
+
 
 
 _Drift:_
@@ -16,11 +18,13 @@ Keyboard: Use the Space key in combination with left or right to drift
 Controller: Use the A button in combination with left or right to drift 
 
 
+
 _Reverse:_
 
 Keyboard: Use the S button to reverse 
 
 Controller: Use the Left Trigger to reverse 
+
 
 
 _Look back:_
