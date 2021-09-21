@@ -1,6 +1,6 @@
 # The vehicle
 
-**Input **
+**Input**
 
 _Acceleration:_
 Keyboard: Use the W key to accelerate 
