@@ -2,12 +2,21 @@
 
 **Input**
 
-_Acceleration:_
+_Acceileration:_
 
 Keyboard: Use the W key to accelerate 
 
 Controller: Use the Right Trigger to accelerate
 
+<br> <hr> 
+<b> sfdfdfdf </b>  
+<a href='link'> klik </a>
+<img src='' width='' height=''>
+
+<ol>
+<li>ctdt</li>
+<li>ctdt</li>
+</ol>
 
 _Drift:_
 
